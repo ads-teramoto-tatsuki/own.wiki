@@ -1,4 +1,3 @@
-# 学習モデル構築にあたっての気づきなどを雑記する
 
 ## バイオリンプロット
 
@@ -9,6 +8,12 @@
 https://qiita.com/TomHortons/items/5b585a6860ff5ccd5ba5
 
 コード
-`plt.rcParams['figure.figsize'] = (15, 12)`
-`sns.violinplot(data_2016['Happiness Score'], data_2016['Region'])`
-`plt.show()`
+
+```
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+plt.rcParams['figure.figsize'] = (15, 12)
+sns.violinplot(data_2016['Happiness Score'], data_2016['Region'])
+plt.show()
+```
