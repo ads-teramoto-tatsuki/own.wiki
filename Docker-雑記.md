@@ -16,5 +16,5 @@
 - すべてのコンテナをrootで作成する
 
 対策例２
-- volumeの指定時にオプションで"Z"をつける
+- volumeの指定時にオプションで"Z"をつける  
   http://docs.docker.jp/engine/userguide/dockervolumes.html#id6
